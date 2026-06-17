@@ -172,6 +172,12 @@ section {
   padding: 8px 16px;
   border-radius: 6px;
   font-size: 14px;
+  transition: all 0.3s ease-in;
+}
+
+.skill-tag:hover{
+  transform: translateY(-5px);
+  border: 1.9px solid #3b82f6;
 }
 
 /* Projects */
@@ -234,11 +240,22 @@ section {
   font-size: 18px;
   font-weight: 600;
   text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s ease-in;
+}
+
+.contact-box a:hover{
+  color: #3b82f6;
 }
 
 .number{
   font-size: 30px;
   color: white;
+  transition: 0.3s ease-in;
+}
+
+.number:hover{
+  color: #3b82f6;
 }
 
 /* === Footer === */
