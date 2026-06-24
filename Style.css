@@ -178,6 +178,7 @@ section {
 .skill-tag:hover{
   transform: translateY(-5px);
   border: 1.9px solid #3b82f6;
+  box-shadow: inset 2px 2px 20px #3b82f6;
 }
 
 /* Projects */
@@ -197,6 +198,7 @@ section {
 .project:hover {
   transform: translateY(-5px);
   border-color: #2563eb;
+  box-shadow: inset 2px 2px 30px #3b82f6;
 }
 .project h4 {
   color: #f1f5f9;
